@@ -1,0 +1,2 @@
+# Published numeric configuration bytes are used in checkpoint provenance.
+configs/*.json -text
