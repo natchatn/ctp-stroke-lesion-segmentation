@@ -1,0 +1,58 @@
+{
+  "dwi": {
+    "split": "test",
+    "split_sha256": "6ff6fe737ba51b5ef27aa64dcf4c0975375334f5fb36f283b443515adbe8df3f",
+    "run": "dwi_medsam2_2411_letterbox512_batch16_shuffled_gdl_smooth1_seed42",
+    "checkpoint_epoch": 32,
+    "checkpoint_sha256": "8ee1b36223d686d8bf72338ca014e5c8be55f51ac7f74a768f30d89fb954ebe8",
+    "prediction_probability_threshold": 0.5,
+    "batch_size": 16,
+    "device": "xpu:0",
+    "subjects": 22,
+    "slices": 1594,
+    "mean_patient_dice": 0.6185833757444492,
+    "mean_patient_iou": 0.48368966224636967
+  },
+  "ctp-cbv": {
+    "split": "test",
+    "split_sha256": "6ff6fe737ba51b5ef27aa64dcf4c0975375334f5fb36f283b443515adbe8df3f",
+    "run": "ctp_medsam2_2d_cbv_gdl_smooth1_seed42",
+    "checkpoint_epoch": 21,
+    "checkpoint_sha256": "56056072434decfd6dcb10d830955e1f739a046ec1abe6477c14a4992c258525",
+    "prediction_probability_threshold": 0.5,
+    "batch_size": 16,
+    "device": "xpu:0",
+    "subjects": 22,
+    "slices": 1594,
+    "mean_patient_dice": 0.0743150069067649,
+    "mean_patient_iou": 0.04134484022974706,
+    "common_coverage": {
+      "subjects": 22,
+      "slices": 1094,
+      "mean_patient_dice": 0.07471259929903647,
+      "mean_patient_iou": 0.04159747587399795,
+      "reference_voxels_outside": 20453
+    }
+  },
+  "ctp-paired": {
+    "split": "test",
+    "split_sha256": "6ff6fe737ba51b5ef27aa64dcf4c0975375334f5fb36f283b443515adbe8df3f",
+    "run": "ctp_medsam2_2d_cbv_cbf_fixed_window_mirror_gdl_smooth1_seed42",
+    "checkpoint_epoch": 25,
+    "checkpoint_sha256": "9b7524cadc440156856e22038c847337ae6cf6a8025ad9ae81c1ddaf0aa69506",
+    "prediction_probability_threshold": 0.5,
+    "batch_size": 16,
+    "device": "xpu:0",
+    "subjects": 22,
+    "slices": 1594,
+    "mean_patient_dice": 0.1859861464103826,
+    "mean_patient_iou": 0.11581727989365487,
+    "common_coverage": {
+      "subjects": 22,
+      "slices": 1094,
+      "mean_patient_dice": 0.1869057545381222,
+      "mean_patient_iou": 0.11657049897246653,
+      "reference_voxels_outside": 20453
+    }
+  }
+}

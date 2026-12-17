@@ -1,0 +1,8 @@
+{
+  "repo_id": "wanglab/MedSAM2",
+  "revision": "e4a6f35edd7e091619cbc0750f462f1574e23955",
+  "filename": "MedSAM2_2411.pt",
+  "sha256": "dcd946a4d934f553236866fc7e8af77f7e931430e9c044f4ac9d6a723630a870",
+  "size_bytes": 156039179,
+  "source": "https://huggingface.co/wanglab/MedSAM2/blob/e4a6f35edd7e091619cbc0750f462f1574e23955/MedSAM2_2411.pt"
+}

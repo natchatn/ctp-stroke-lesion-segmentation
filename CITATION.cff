@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research baseline, please cite the project and the underlying dataset."
+title: "CT Perfusion Based Stroke Lesion Segmentation Compared with MRI DWI"
+type: software
+authors:
+  - given-names: Natchanon
+    family-names: Meechana
+  - given-names: Phutharit
+    family-names: Promin
+  - given-names: Piyathida
+    family-names: Sukniran
+  - given-names: Trin
+    family-names: Kittacharoenchai

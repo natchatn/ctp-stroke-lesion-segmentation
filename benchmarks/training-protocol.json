@@ -1,0 +1,58 @@
+{
+  "D1": {
+    "run": "dwi_medsam2_2411_letterbox512_batch16_shuffled_seed42",
+    "device_at_run_setup": "xpu:0",
+    "batch_size": 16,
+    "training_slices": 6185,
+    "optimizer_updates": 447
+  },
+  "D2": {
+    "run": "dwi_unet_letterbox512_batch16_shuffled_seed42",
+    "device_at_run_setup": "cuda:0",
+    "batch_size": 16,
+    "training_slices": 6185,
+    "optimizer_updates": 447
+  },
+  "D3": {
+    "run": "dwi_swin_unet_letterbox512_batch16_shuffled_seed42",
+    "device_at_run_setup": "cuda:0",
+    "batch_size": 16,
+    "training_slices": 6185,
+    "optimizer_updates": 447
+  },
+  "D4": {
+    "run": "dwi_medsam2_2411_25d_letterbox512_batch16_shuffled_seed42",
+    "device_at_run_setup": "xpu:0",
+    "batch_size": 16,
+    "training_slices": 6185,
+    "optimizer_updates": 447
+  },
+  "D5": {
+    "run": "dwi_medsam2_2411_letterbox512_batch16_shuffled_gdl_smooth1_seed42",
+    "device_at_run_setup": "cuda:0",
+    "batch_size": 16,
+    "training_slices": 6185,
+    "optimizer_updates": 447
+  },
+  "D6": {
+    "run": "dwi_medsam2_2411_25d_letterbox512_batch16_shuffled_gdl_smooth1_seed42",
+    "device_at_run_setup": "cuda:0",
+    "batch_size": 16,
+    "training_slices": 6185,
+    "optimizer_updates": 447
+  },
+  "C1": {
+    "run": "ctp_medsam2_2d_cbv_gdl_smooth1_seed42",
+    "device_at_run_setup": "xpu:0",
+    "batch_size": 16,
+    "training_slices": 4338,
+    "optimizer_updates": 307
+  },
+  "C2": {
+    "run": "ctp_medsam2_2d_cbv_cbf_fixed_window_mirror_gdl_smooth1_seed42",
+    "device_at_run_setup": "xpu:0",
+    "batch_size": 16,
+    "training_slices": 4327,
+    "optimizer_updates": 307
+  }
+}

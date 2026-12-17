@@ -1,0 +1,28 @@
+{
+  "architecture": "UNet2D",
+  "base_channels": 16,
+  "initialization": "random",
+  "seed": 42,
+  "precision": "float32",
+  "spatial_preprocessing": "letterbox_512_v1",
+  "data_order": "shuffle_patients_then_slices",
+  "sampler": "shuffle_patient_blocks_and_slices_without_replacement",
+  "patient_window": 1,
+  "batching": "within_patient_keep_last",
+  "batch_size": 16,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "empty_target_dice": "skip",
+  "validation_metric_aggregation": "mean_patient_foreground_overlap",
+  "callback_monitor": "mean_patient_iou",
+  "test_usage": "held_out",
+  "scheduler": {
+    "factor": 0.5,
+    "patience": 3,
+    "threshold": 0.0001,
+    "threshold_mode": "abs",
+    "cooldown": 0,
+    "min_lr": 0.000001
+  },
+  "early_stopping": {"patience": 10, "min_delta": 0.0001}
+}

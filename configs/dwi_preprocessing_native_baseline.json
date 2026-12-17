@@ -1,0 +1,27 @@
+{
+  "orientation": [
+    "R",
+    "A",
+    "S"
+  ],
+  "normalization": "per_volume_positive_dwi_percentiles",
+  "percentiles": [
+    1.0,
+    99.0
+  ],
+  "input_range": [
+    0.0,
+    1.0
+  ],
+  "resize": null,
+  "padding": "centered_zero_to_multiple",
+  "padding_multiple": 16,
+  "tensor_dtype": "float32",
+  "planned_batch_size": 1,
+  "status": "baseline_rules_recorded",
+  "training_slice_selection": "normalized_dwi_has_nonzero_pixel",
+  "validation_test_slice_selection": "all_source_slices",
+  "evaluation_grid": "paired_source_grid_after_unpadding_and_inverse_orientation",
+  "reference": "binary_follow_up_infarct_reference",
+  "prediction_probability_threshold": 0.5
+}

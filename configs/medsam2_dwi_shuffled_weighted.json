@@ -1,0 +1,45 @@
+{
+  "seed": 42,
+  "architecture": "MedSAM2SliceModel",
+  "upstream_commit": "332f30d420f1d1b08e2a79b3ae6a602458808383",
+  "model_config": "configs/sam2.1_hiera_t512.yaml",
+  "pretrained_filename": "MedSAM2_2411.pt",
+  "pretrained_sha256": "dcd946a4d934f553236866fc7e8af77f7e931430e9c044f4ac9d6a723630a870",
+  "mode": "automatic_2d_empty_prompt_no_video_memory",
+  "trainable_components": [
+    "image_encoder",
+    "mask_decoder_except_quality_and_object_score_heads"
+  ],
+  "input_transform": "baseline_positive_dwi_p1_p99_then_letterbox512_rgb_imagenet_mean_std",
+  "output_transform": "model_grid_logits_then_inverse_letterbox_before_source_metrics",
+  "label_transform": "nearest_exact_letterbox_for_loss_untouched_source_for_metrics",
+  "spatial_preprocessing": "letterbox_512_v1",
+  "spatial_input_layout": "contiguous_nchw_before_convolution",
+  "prediction_probability_threshold": 0.5,
+  "batch_size": 16,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "empty_target_dice": "skip",
+  "data_order": "shuffle_patients_then_slices",
+  "batching": "within_patient_keep_last",
+  "sampler": "shuffle_patient_blocks_and_slices_without_replacement",
+  "patient_window": 1,
+  "scheduler": {
+    "factor": 0.5,
+    "patience": 3,
+    "threshold": 0.0001,
+    "threshold_mode": "abs",
+    "cooldown": 0,
+    "min_lr": 1e-06
+  },
+  "early_stopping": {
+    "patience": 10,
+    "min_delta": 0.0001
+  },
+  "validation_metric_aggregation": "mean_patient_foreground_overlap",
+  "test_usage": "held_out",
+  "class_weight": {
+    "enabled": true,
+    "lesion_weight": 5.0
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "architecture": "SwinUnet2D",
+  "seed": 42,
+  "model_config": {
+    "embed_dim": 96,
+    "depths": [
+      2,
+      2,
+      6,
+      2
+    ],
+    "num_heads": [
+      3,
+      6,
+      12,
+      24
+    ],
+    "window_size": 7,
+    "drop_path_rate": 0.1,
+    "use_checkpoint": true
+  },
+  "pretrained_filename": "swin_tiny_patch4_window7_224.pth",
+  "pretrained_sha256": "9f71c168d837d1b99dd1dc29e14990a7a9e8bdc5f673d46b04fe36fe15590ad3",
+  "precision": "float32",
+  "spatial_preprocessing": "letterbox_512_v1",
+  "data_order": "shuffle_patients_then_slices",
+  "sampler": "shuffle_patient_blocks_and_slices_without_replacement",
+  "patient_window": 1,
+  "batching": "within_patient_keep_last",
+  "batch_size": 8,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "empty_target_dice": "skip",
+  "validation_metric_aggregation": "mean_patient_foreground_overlap",
+  "callback_monitor": "mean_patient_iou",
+  "test_usage": "held_out",
+  "scheduler": {
+    "factor": 0.5,
+    "patience": 3,
+    "threshold": 0.0001,
+    "threshold_mode": "abs",
+    "cooldown": 0,
+    "min_lr": 1e-06
+  },
+  "early_stopping": {
+    "patience": 10,
+    "min_delta": 0.0001
+  }
+}

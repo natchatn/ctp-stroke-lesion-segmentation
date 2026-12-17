@@ -1,0 +1,9 @@
+id,run,model_or_inputs,loss,selected_epoch,completed_epochs,subjects,slices,mean_patient_dice,mean_patient_iou,shared_slices,shared_mean_patient_dice,shared_mean_patient_iou
+D1,dwi_medsam2_2411_letterbox512_batch16_shuffled_seed42,MedSAM2 2D,BCE + soft Dice,50,50,22,1448,0.6118969874841576,0.4816997992901925,,,
+D2,dwi_unet_letterbox512_batch16_shuffled_seed42,U-Net 2D,BCE + soft Dice,49,50,22,1448,0.5803175965062023,0.44467605159447243,,,
+D3,dwi_swin_unet_letterbox512_batch16_shuffled_seed42,Swin-Unet 2D,BCE + soft Dice,48,50,22,1448,0.5625269622858874,0.43841233751137926,,,
+D4,dwi_medsam2_2411_25d_letterbox512_batch16_shuffled_seed42,MedSAM2 2.5D,BCE + soft Dice,45,50,22,1448,0.6577355419611272,0.5258276404952986,,,
+D5,dwi_medsam2_2411_letterbox512_batch16_shuffled_gdl_smooth1_seed42,MedSAM2 2D,BCE + GDL (smooth 1),32,42,22,1448,0.6838222842097305,0.5576810345476082,,,
+D6,dwi_medsam2_2411_25d_letterbox512_batch16_shuffled_gdl_smooth1_seed42,MedSAM2 2.5D,BCE + GDL (smooth 1),41,50,22,1448,0.670677048355273,0.541122195211805,,,
+C1,ctp_medsam2_2d_cbv_gdl_smooth1_seed42,CBV only,BCE + GDL (smooth 1),21,23,22,1448,0.09233035030995757,0.05154136101523377,914,0.0925909989288917,0.051703636909152854
+C2,ctp_medsam2_2d_cbv_cbf_fixed_window_mirror_gdl_smooth1_seed42,CBV + CBF and mirrors,BCE + GDL (smooth 1),25,35,22,1448,0.24430220986977033,0.15361487062478846,914,0.24537633957883218,0.1545950587697271
