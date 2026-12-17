@@ -1,0 +1,82 @@
+# Python environments, caches and build artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Jupyter checkpoints and local copies with saved outputs
+.ipynb_checkpoints/
+/.local_backups/
+
+# Local datasets and medical images
+/data/
+/train/
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+*.mha
+*.mhd
+
+# Generated experiment outputs and model weights
+/experiments/
+/results/
+/outputs/
+/checkpoints/
+/pretrained_ckpt/
+/weights/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+*.npz
+
+# Generated audit caches, diagnostics and machine environment reports
+# Keep preprocessing rules, patient split, geometry review and selected-slice
+# manifest under version control; the last two refer to local source files.
+/configs/dwi_reference_audit.json
+/configs/dwi_native_training_input_audit.json
+/configs/dwi_environment.json
+/configs/dwi_one_batch_test.json
+
+# Local command notes, temporary files and transfer archives
+/scripts/train.txt
+*.tmp
+*.download
+*.log
+*.bak
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Credentials and machine/editor settings
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local dataset records and copied artifacts
+/configs/dwi_patient_split_seed42.json
+/configs/dwi_geometry_review.json
+/configs/dwi_native_training_slices_seed42.json
+/configs/ctp_single_map_slices_seed42.json
+/configs/ctp_pair_fixed_window_seed42.json
+/experiment_archive/
+/runpod_backups/
+/external_tools/
+/tmp/
+/.codex/
+*.bundle
